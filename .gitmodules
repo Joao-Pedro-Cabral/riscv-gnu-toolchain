@@ -1,7 +1,7 @@
 [submodule "binutils"]
 	path = binutils
-	url = https://sourceware.org/git/binutils-gdb.git
-	branch = binutils-2_46-branch
+	url = git@github.com:Joao-Pedro-Cabral/binutils.git
+	branch = master
 	shallow = true
 [submodule "gcc"]
 	path = gcc

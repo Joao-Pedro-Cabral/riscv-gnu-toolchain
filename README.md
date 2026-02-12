@@ -522,3 +522,6 @@ you should take care to ensure that both newlib and the external library are bui
 Errors that indicate a code model mismatch include "relocation overflow" or "relocation truncated" errors from the linker being unable to successfully relocate symbols in the executable.
 
 By default, `riscv-gnu-toolchain` builds newlib with `-mcmodel=medlow`. You can use the alternative `medany` code model (as used in libgloss-htif) by passing `--with-cmodel=medany` to the configure script.
+
+### Commands
+The file commands.txt contains the commands that I (João Miranda) use to build gcc.
